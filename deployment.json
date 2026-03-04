@@ -1,14 +1,20 @@
 {
-  "active_environment": "blue",
-  "last_deployed": "2026-02-26T10:00:00Z",
-  "deployed_by": "initial-setup",
-  "version": "1.0.0",
+  "active_environment": "green",
+  "last_deployed": "2026-03-04T15:11:00Z",
+  "deployed_by": "theoboyesen",
+  "version": "2.0.0",
   "history": [
     {
       "environment": "blue",
       "version": "1.0.0",
       "timestamp": "2026-02-26T10:00:00Z",
       "action": "initial-deploy"
+    },
+    {
+      "environment": "green",
+      "version": "2.0.0",
+      "timestamp": "2026-03-04T15:11:00Z",
+      "action": "deploy-switch"
     }
   ]
 }
